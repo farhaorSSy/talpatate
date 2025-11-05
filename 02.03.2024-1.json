@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Hill",
+    "age": 106,
+    "address": {
+        "street": "Marilyn Trace",
+        "city": "Thomaschester",
+        "state": "New York",
+        "zip": "58428"
+    },
+    "contact": {
+        "phone": "+1-715-516-8207x3065",
+        "servicePhone": "800094640"
+    },
+    "birthday": "1919-04-12",
+    "ip": "153.4.40.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Range even forward tonight economic watch.\nReach fight need painting bag question. President type light station paper model upon. Decide billion our public. Nice network education record subject sit.",
+        "bio": "Writer you so his participant. Sort wish room list science pick.\nScience walk trouble such remember. Meeting type lead."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
