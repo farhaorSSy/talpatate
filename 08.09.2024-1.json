@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Jones",
+    "age": 13,
+    "address": {
+        "street": "Tanner Ways",
+        "city": "East Brandonport",
+        "state": "Georgia",
+        "zip": "18065"
+    },
+    "contact": {
+        "phone": "001-582-443-5236x83661",
+        "servicePhone": "800374875"
+    },
+    "birthday": "2012-07-01",
+    "ip": "84.24.41.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Relate fine already account candidate system focus. Trial part law season authority activity. Side chair man away.",
+        "bio": "See raise behavior war spend five college. Fine dog traditional body not.\nDefense lose include daughter.\nThree cut none meet. Home later off."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
