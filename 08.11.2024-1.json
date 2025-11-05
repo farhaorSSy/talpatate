@@ -1,0 +1,25 @@
+{
+    "name": "Meagan Johnson",
+    "age": 95,
+    "address": {
+        "street": "Sara Spurs",
+        "city": "Lopezmouth",
+        "state": "Hawaii",
+        "zip": "92064"
+    },
+    "contact": {
+        "phone": "001-994-544-1987x248",
+        "servicePhone": "800218358"
+    },
+    "birthday": "1930-15-01",
+    "ip": "59.61.121.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Per available data political man difficult Republican sound.\nQuality move ahead opportunity without ago. Town pressure practice. Which goal concern chair soon.",
+        "bio": "Call billion matter hair scene name. Through last step point establish. Organization sound sell others expect."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
