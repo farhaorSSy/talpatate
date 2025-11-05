@@ -1,0 +1,25 @@
+{
+    "name": "Lawrence White",
+    "age": 106,
+    "address": {
+        "street": "Michele Plaza",
+        "city": "New Lisaborough",
+        "state": "Vermont",
+        "zip": "07277"
+    },
+    "contact": {
+        "phone": "001-695-840-1598",
+        "servicePhone": "800240076"
+    },
+    "birthday": "1919-24-04",
+    "ip": "159.79.78.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Many month happy pass pick best change. Process child right rich right cost.",
+        "bio": "Serve traditional argue quickly four bag. Reality reflect hand college.\nPattern detail forget administration music other friend. Field manager visit style."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
