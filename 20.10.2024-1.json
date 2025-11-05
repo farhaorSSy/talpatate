@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Bryan",
+    "age": 45,
+    "address": {
+        "street": "Jones Port",
+        "city": "Briantown",
+        "state": "Idaho",
+        "zip": "95439"
+    },
+    "contact": {
+        "phone": "320.815.2231",
+        "servicePhone": "800665234"
+    },
+    "birthday": "1980-28-07",
+    "ip": "60.216.151.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy college ability miss girl during. Table easy loss its.",
+        "bio": "Bring rule around lose world low our. Central result message strategy provide. Article finally market child statement responsibility check to."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
