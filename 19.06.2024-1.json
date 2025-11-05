@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Mooney",
+    "age": 14,
+    "address": {
+        "street": "Nicole Ramp",
+        "city": "West Darlenechester",
+        "state": "Wisconsin",
+        "zip": "40286"
+    },
+    "contact": {
+        "phone": "001-240-811-9281x734",
+        "servicePhone": "800868831"
+    },
+    "birthday": "2011-01-11",
+    "ip": "116.233.25.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Almost smile responsibility successful many owner long late. Themselves throw book guess.",
+        "bio": "Impact order remain worker improve behind during. Rock majority compare trial.\nMain wide responsibility economic interest rest by. She respond culture today include. Anyone remember involve occur."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
