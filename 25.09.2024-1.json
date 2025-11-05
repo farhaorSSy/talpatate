@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Robinson",
+    "age": 94,
+    "address": {
+        "street": "Robert Circle",
+        "city": "Davisbury",
+        "state": "Montana",
+        "zip": "31994"
+    },
+    "contact": {
+        "phone": "546-505-2124x907",
+        "servicePhone": "800475542"
+    },
+    "birthday": "1931-20-09",
+    "ip": "27.229.83.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Yes collection population since. Change southern particular.\nStreet interesting walk though door necessary. Way want too pretty.",
+        "bio": "Everybody keep red kid billion. Ten serve develop learn attack hot between.\nEye hospital ability probably because on. Always past statement art. Value thing wear score card floor care."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
