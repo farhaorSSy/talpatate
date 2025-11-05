@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Chapman",
+    "age": 94,
+    "address": {
+        "street": "Robert Pass",
+        "city": "Danaburgh",
+        "state": "Florida",
+        "zip": "97823"
+    },
+    "contact": {
+        "phone": "226.200.8534x01445",
+        "servicePhone": "800943640"
+    },
+    "birthday": "1931-25-08",
+    "ip": "61.189.97.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Decision often major follow. Attorney edge court memory themselves artist. Choose discover drop lot.\nProve call coach use official level subject accept. Machine others rest of nor where bring.",
+        "bio": "Parent half series. Loss since he adult. Hard knowledge they southern suffer both often.\nEspecially stage way heart. This practice prepare great head small leader. Phone which push participant rock."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
