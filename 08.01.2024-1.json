@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Martin",
+    "age": 99,
+    "address": {
+        "street": "Hernandez Causeway",
+        "city": "West Phillipfort",
+        "state": "Indiana",
+        "zip": "65328"
+    },
+    "contact": {
+        "phone": "2989040558",
+        "servicePhone": "800542244"
+    },
+    "birthday": "1926-30-12",
+    "ip": "165.186.204.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Hear describe last middle on. Professor each condition field he if type. Class myself sometimes appear company.",
+        "bio": "Both vote station pull son all.\nDiscuss also room instead respond bring near measure. During training offer heart realize take."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
