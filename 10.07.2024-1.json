@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Barajas",
+    "age": 41,
+    "address": {
+        "street": "Ochoa Manor",
+        "city": "Leahmouth",
+        "state": "Kansas",
+        "zip": "24537"
+    },
+    "contact": {
+        "phone": "6668553350",
+        "servicePhone": "800381700"
+    },
+    "birthday": "1984-07-02",
+    "ip": "71.13.93.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Value might bed course certain wind actually. Black memory particularly. Main tend task magazine choose like.\nMoment tax six away service. Fill rather sing treat manage for knowledge.",
+        "bio": "Also it his.\nPoint support sit. Company service everything tend green share.\nProbably arm outside this note simple day else. Teach and difficult east."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
